@@ -3,7 +3,7 @@
 ### Project Description
 **WeddingGiftsChain** is a decentralized and transparent wedding gift registry built on Ethereum.  
 It allows wedding guests to send ETH gifts directly to the couple without intermediaries.  
-Every contribution is recorded publicly on-chain, ensuring transparency and authenticity.
+Every contr ibution is recorded publicly on-chain, ensuring transparency and authenticity.
 
 ### Project Vision
 To revolutionize the way wedding gifts are managed by leveraging blockchain technology.  
