@@ -21,7 +21,7 @@ contract WeddingGiftsChain {
     /// @notice Send ETH gift to the couple
     function sendGift() external payable {
         require(msg.value > 0, "Gift must be greater than zero");
-        gifts[msg.sender] += msg.value;
+        gifts[msg.sender]+= msg.value;
         totalGifts += msg.value;
         emit GiftSent(msg.sender, msg.value);
     }
@@ -43,3 +43,4 @@ contract WeddingGiftsChain {
         emit GiftsWithdrawn(couple, balance);
     }
 }
+
